@@ -88,6 +88,7 @@ DSA
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Milankumar9798/DSA_Solution/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Milankumar9798/DSA_Solution/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Milankumar9798/DSA_Solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Milankumar9798/DSA_Solution/tree/master/0349-intersection-of-two-arrays) |
@@ -193,6 +194,7 @@ DSA
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Milankumar9798/DSA_Solution/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/Milankumar9798/DSA_Solution/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Milankumar9798/DSA_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Milankumar9798/DSA_Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
