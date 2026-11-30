@@ -96,6 +96,7 @@ DSA
 | [0451-sort-characters-by-frequency](https://github.com/Milankumar9798/DSA_Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0705-design-hashset](https://github.com/Milankumar9798/DSA_Solution/tree/master/0705-design-hashset) |
 | [1096-brace-expansion-ii](https://github.com/Milankumar9798/DSA_Solution/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/Milankumar9798/DSA_Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Milankumar9798/DSA_Solution/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Milankumar9798/DSA_Solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Milankumar9798/DSA_Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -213,6 +214,7 @@ DSA
 | [1140-stone-game-ii](https://github.com/Milankumar9798/DSA_Solution/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/Milankumar9798/DSA_Solution/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Milankumar9798/DSA_Solution/tree/master/1260-shift-2d-grid) |
+| [1357-apply-discount-every-n-orders](https://github.com/Milankumar9798/DSA_Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Milankumar9798/DSA_Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Milankumar9798/DSA_Solution/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Milankumar9798/DSA_Solution/tree/master/1406-stone-game-iii) |
@@ -390,6 +392,7 @@ DSA
 | ------- |
 | [0155-min-stack](https://github.com/Milankumar9798/DSA_Solution/tree/master/0155-min-stack) |
 | [0705-design-hashset](https://github.com/Milankumar9798/DSA_Solution/tree/master/0705-design-hashset) |
+| [1357-apply-discount-every-n-orders](https://github.com/Milankumar9798/DSA_Solution/tree/master/1357-apply-discount-every-n-orders) |
 ## Monotonic Stack
 |  |
 | ------- |
