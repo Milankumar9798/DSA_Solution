@@ -64,6 +64,7 @@ DSA
 | [0005-longest-palindromic-substring](https://github.com/Milankumar9798/DSA_Solution/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Milankumar9798/DSA_Solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Milankumar9798/DSA_Solution/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/Milankumar9798/DSA_Solution/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/Milankumar9798/DSA_Solution/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/Milankumar9798/DSA_Solution/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Milankumar9798/DSA_Solution/tree/master/0509-fibonacci-number) |
@@ -298,6 +299,7 @@ DSA
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Milankumar9798/DSA_Solution/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/Milankumar9798/DSA_Solution/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/Milankumar9798/DSA_Solution/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Milankumar9798/DSA_Solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Milankumar9798/DSA_Solution/tree/master/0342-power-of-four) |
@@ -416,6 +418,7 @@ DSA
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Milankumar9798/DSA_Solution/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Milankumar9798/DSA_Solution/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Milankumar9798/DSA_Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Radix Sort
